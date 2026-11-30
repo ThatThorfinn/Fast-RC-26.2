@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "rightclickmod",
+  "version": "${version}",
+  "name": "RightClickMod",
+  "description": "Standalone fast right-click mod with configurable delay and ModMenu settings.",
+  "authors": ["Kai"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.rightclickmod.RightClickModClient"],
+    "modmenu": ["com.rightclickmod.config.RightClickModMenu"]
+  },
+  "mixins": ["rightclickmod.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}
